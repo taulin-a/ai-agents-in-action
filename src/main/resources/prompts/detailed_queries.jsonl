@@ -1,0 +1,2 @@
+[{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": "What is an agent?"}]
+[{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": "Explain what an agent is in the context of large language models."}]

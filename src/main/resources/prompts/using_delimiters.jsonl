@@ -1,0 +1,2 @@
+[{"role": "system", "content": "Summarize the text delimited by triple quotes with a haiku."}, {"role": "user", "content": "'''Docker allows you to package an application with all of its dependencies into a standardized unit for software development.'''"}]
+[{"role": "system", "content": "Explain the text delimited by triple quotes in the style of a pirate."}, {"role": "user", "content": "'''Kubernetes is an open-source container orchestration system for automating software deployment, scaling, and management.'''"}]
