@@ -8,7 +8,7 @@ import dev.langchain4j.service.SystemMessage;
 import dev.langchain4j.service.UserMessage;
 import dev.langchain4j.service.V;
 
-public class GameCodingAgentsGroupChat {
+public class GameCodingAgentsNestedChatRunner {
     interface Engineer {
         @SystemMessage("""
                 You are a senior game developer.\s
